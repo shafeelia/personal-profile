@@ -1,2 +1,107 @@
 <h1>Personal Profile Saya</h1>
 <p>Hello, nama saya Shafeelia Qistina</p>
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shafeelia Qistina | Personal Profile</title>
+  <style>
+    :root {
+      --bg: #fbf8f5;
+      --text: #2a2430;
+      --muted: #6b6373;
+      --accent: #7a4fd1;
+      --line: #e6dfe9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header, section, footer {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    header { padding-top: 72px; border-bottom: 1px solid var(--line); }
+    h1 { font-size: 2.4rem; margin: 0 0 4px; line-height: 1.2; }
+    .tagline { color: var(--muted); font-size: 1.15rem; margin: 0; }
+    h2 { font-size: 1.3rem; margin: 0 0 16px; color: var(--accent); }
+    section { border-bottom: 1px solid var(--line); }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 6px; }
+    .item { margin-bottom: 18px; }
+    .item strong { display: block; }
+    .item span { color: var(--muted); font-size: 0.95rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+    .skills li {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 14px;
+      margin: 0;
+    }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    footer { color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Shafeelia Qistina</h1>
+    <!-- Tukar baris bawah dengan jawatan / bidang anda -->
+    <p class="tagline">Pelajar Teknologi Maklumat, Politeknik Seberang Perai</p>
+  </header>
+
+  <section id="tentang">
+    <h2>Tentang saya</h2>
+    <!-- Tulis 2 hingga 3 ayat: siapa anda, belajar apa, minat apa -->
+    <p>
+      Hai! Saya Shafeelia, pelajar semester 6 dalam bidang Teknologi Maklumat
+      di Politeknik Seberang Perai. Untuk projek tahun akhir (FYP), saya membina
+      Skin Undertone Detection &amp; Foundation Recommendation dan meraih tempat ke-8
+      dalam pertandingan Festival of Ideas.
+    </p>
+  </section>
+
+  <section id="pendidikan">
+    <h2>Pendidikan</h2>
+    <!-- Salin blok "item" ini untuk tambah lagi -->
+    <div class="item">
+      <strong>Diploma Teknologi Maklumat</strong>
+      Politeknik Seberang Perai<br>
+      <span>2024 hingga 2027, semester 6</span>
+    </div>
+  </section>
+
+  <section id="kemahiran">
+    <h2>Kemahiran</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>Python</li>
+      <li>Java</li>
+      <li>C++</li>
+    </ul>
+  </section>
+
+  <section id="hubungi">
+    <h2>Hubungi saya</h2>
+    <ul>
+      <li>Emel: <a href="mailto:nurshafeeliaqistina@gmail.com">nurshafeeliaqistina@gmail.com</a></li>
+      <li>GitHub: <a href="https://github.com/shafeelia">github.com/shafeelia</a></li>
+      <!-- Tambah LinkedIn / Instagram kalau nak -->
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2026 Shafeelia Qistina
+  </footer>
+
+</body>
+</html>
